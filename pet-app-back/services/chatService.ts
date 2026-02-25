@@ -6,7 +6,7 @@ const knowledgeBase = [
     { keywords: ['gracias', 'hola', 'hi'], response: '¡Hola! ¿En qué puedo ayudarte hoy? Pregúntame sobre alimentación, vacunas o cuidados.' }
 ];
 
-exports.getChatResponse = (userInput) => {
+export const getChatResponse = (userInput: any) => {
   const userMessage = userInput.text;
   console.log('userMessage', userMessage)
   const lowerInput = (userMessage ?? '').toLowerCase();

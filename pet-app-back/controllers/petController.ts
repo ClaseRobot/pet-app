@@ -1,4 +1,5 @@
 // # Lógica de negocio para pets
+import { Request, Response } from "express";
 
 // Simula una base de datos con datos de mascotas
 const petsData = [
@@ -8,6 +9,6 @@ const petsData = [
   { id: 4, name: 'Argentino', species: 'Alien', breed: 'Reptiliano', age: 99 },
 ];
 
-export const getAllPets = (req, res) => {
+export const getAllPets = (req: Request, res: Response) => {
   res.json(petsData)
 }

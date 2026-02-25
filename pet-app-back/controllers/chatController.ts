@@ -1,6 +1,7 @@
-const chatService = require('../services/chatServive')
+import { Request, Response } from "express";
+import { getChatResponse } from '../services/chatService'
 
-exports.handleChat = (req, res) => {
+export const handleChat = (req: Request, res: Response) => {
   // Obtener el mensaje del usuario del cuerpo de la peticion
   const message = req.body
   console.log('handleChat', message)
@@ -9,7 +10,7 @@ exports.handleChat = (req, res) => {
     return res.status(400).json({ error: 'Falta el campo message de la peticion'})
   }
 
-  const botResponse = chatService.getChatResponse(message)
+  const botResponse = getChatResponse(message)
 
   res.json(botResponse)
 }

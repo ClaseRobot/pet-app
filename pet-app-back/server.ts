@@ -1,15 +1,20 @@
 // Archivo principal para iniciar el servidor
-// import connectDB from './config/db';
-const connectDB = require('./config/db')
-const express = require('express');
-const cors = require('cors')
+import connectDB from './config/db';
+import express from 'express';
+import cors from 'cors'
+
+import petRoutes from './routes/petRoutes'
+import userRoutes from './routes/userRoutes'
+import chatRoutes from './routes/chatRoutes'
+import authRoutes from './routes/authRoutes'
+
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-const petRoutes = require('./routes/petRoutes')
-const userRoutes = require('./routes/userRoutes')
-const chatRoutes = require('./routes/chatRoutes')
-const authRoutes = require('./routes/authRoutes')
+// const petRoutes = require('./routes/petRoutes')
+// const userRoutes = require('./routes/userRoutes')
+// const chatRoutes = require('./routes/chatRoutes')
+// const authRoutes = require('./routes/authRoutes')
 
 
 // Middleware: permite a Express procesar JSON.

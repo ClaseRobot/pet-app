@@ -1,3 +1,4 @@
+import { Request, Response } from "express";
 // # Lógica de negocio para usuarios
 // type Mascota = {
 //   nombre: string;
@@ -64,6 +65,6 @@ const usuarios = [
 console.log(usuarios);
 
 
-export const getUser = (req, res) => {
+export const getUser = (req: Request, res: Response) => {
   res.json(usuarios);
 }

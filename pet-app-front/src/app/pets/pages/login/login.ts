@@ -42,7 +42,7 @@ export default class Login {
   }
 
   onSubmit() {
-    console.log(this.loginForm) // revisar que al hacer click en sign in sin haber escrito algo no lo envia
+    console.log('onSubmit login', this.loginForm) // revisar que al hacer click en sign in sin haber escrito algo no lo envia
     this.loginForm.markAllAsTouched();
     if(this.loginForm.invalid) {
       this.loginForm.markAllAsTouched();

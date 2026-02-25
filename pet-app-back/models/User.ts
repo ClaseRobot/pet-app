@@ -1,6 +1,5 @@
 // Esquema para User
-// import mongoose from "mongoose";
-const mongoose = require('mongoose')
+import mongoose from "mongoose";
 
 const UserSchema = new mongoose.Schema({
   name: { type: String, required: true },
@@ -10,5 +9,5 @@ const UserSchema = new mongoose.Schema({
   createdAt: { type: String, default: Date.now }
 });
 
-// export default mongoose.model('User', UserSchema)
-module.exports = mongoose.model('User', UserSchema)
+export default mongoose.model('User', UserSchema)
+// module.exports = mongoose.model('User', UserSchema)

@@ -52,6 +52,10 @@ export class AuthService {
   // Endpoint al back
 
   login(email: string, password: string): Observable<AuthResponse> {
+    console.log({
+      "email": email,
+      "password": password
+    })
     return this.http.post<AuthResponse>(`${this.apiUrl}/auth`, { email, password })
       .pipe(
         tap(response => {
